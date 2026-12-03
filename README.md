@@ -1,5 +1,7 @@
 # Spendly
 
+[![CI](https://github.com/forjoa/spendly/actions/workflows/ci.yml/badge.svg)](https://github.com/forjoa/spendly/actions/workflows/ci.yml)
+
 **Automatic expense tracking without manual entry.**
 
 Spendly captures financial transactions, processes them automatically, and sends them to the tools people already use.
